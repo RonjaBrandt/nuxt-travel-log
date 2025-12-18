@@ -11,7 +11,6 @@ Make sure to install dependencies:
 # pnpm
 pnpm install
 
-
 ```
 
 ## Development Server
@@ -28,11 +27,10 @@ pnpm dev
 
 Build the application for production:
 
-```bash
+````bash
 
 # pnpm
 pnpm build
-
 
 Locally preview production build:
 
@@ -41,4 +39,4 @@ Locally preview production build:
 
 # pnpm
 pnpm preview
-```
+````
